@@ -687,6 +687,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function startHeroCycle() {
     if (!tabs.length) return;
     if (heroTimer) clearInterval(heroTimer);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     heroTimer = setInterval(() => setHeroSlide(activeIdx + 1, true), 5500);
   }
 
@@ -854,6 +855,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function restartFcTimer() {
       if (fcTimer) clearInterval(fcTimer);
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       fcTimer = setInterval(() => goToSlide(fcIndex + 1), 3400);
     }
 
