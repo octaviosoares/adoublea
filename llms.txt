@@ -1,0 +1,50 @@
+# ADOUBLEA Engenharia Energia
+
+> Empresa brasileira de engenharia especializada em projetos básico e executivo, construção civil, montagem eletromecânica, sistemas SCADA, proteção digital e comissionamento de subestações elétricas (13,8 kV a 500 kV), linhas de transmissão de alta tensão e automação industrial.
+
+## Dados Institucionais e Contato
+- **Nome Oficial:** ADOUBLEA Engenharia Energia (AdoubleA Engenharia)
+- **Website:** https://www.adoublea.com.br/
+- **Sede:** Rua da Passagem, 83, 3º andar - sala 307, Botafogo, Rio de Janeiro - RJ, Brasil — CEP: 22.290-030
+- **Telefones:** +55 21 99826-9895 | +55 21 97177-0469
+- **E-mail:** contato@adoublea.com.br
+- **Idiomas atendidos:** Português (`pt-BR`), Inglês (`en`) e Espanhol (`es`)
+- **Área de cobertura:** Todo o território nacional (Brasil)
+
+## Escopo Técnico e Especialidades
+1. **Subestações Elétricas e Industriais (13,8 kV / 88 kV / 138 kV / 230 kV / 345 kV / 440 kV / 500 kV):**
+   - Projetos básico e executivo, memórias de cálculo, estudos elétricos e especificações técnicas.
+   - Subestações convencionais isoladas a ar (AIS) e subestações blindadas isoladas a gás SF6 (GIS).
+   - Obras civis, montagem eletromecânica, instalação de pátios, transformadores, disjuntores, seccionadoras, TPs, TCs e painéis.
+   - Parametrização de sistemas de proteção (relés digitais multifunção), ensaios elétricos e comissionamento.
+2. **Linhas de Transmissão de Alta Tensão (13,8 kV a 500 kV):**
+   - Estudos, projetos básico e executivo, relocação, seccionamento e recapacitação de linhas de transmissão.
+   - Obras civis, fundações especiais (incluindo travessias aquáticas), montagem de torres e lançamento de cabos condutores, para-raios e OPGW.
+   - Comissionamento e entrega definitiva para operação.
+3. **Automação Industrial, Sistemas SCADA e Instrumentação:**
+   - Configuração e implantação de Sistemas SCADA em salas de controle locais e remotas.
+   - Programação de CLPs (incluindo arquiteturas redundantes Allen-Bradley/Rockwell), redes industriais Fieldbus e integração de sistemas.
+   - Montagem, calibração e testes funcionais de instrumentação industrial (vazão, pressão, densidade, temperatura, vibração Bently Nevada, detecção de hidrocarbonetos e combate a incêndio).
+   - Start-up, documentação as-built, treinamento e operação assistida.
+
+## Principais Clientes e Setores Atendidos
+- **Setor Elétrico e Transmissão:** Furnas, ONS (Operador Nacional do Sistema Elétrico), TermoRio, Elecnor, CYMI MASA, CTEEP / IEPINHEIROS, Ampla.
+- **Óleo, Gás, Refino e Petroquímica:** Petrobras (REDUC, REMAN, Projeto PEGASO), Transpetro, BR Aviation (Galeão/GARIO), Chevron Texaco, RioPolímeros.
+- **Infraestrutura, Aeroportos, Saneamento e Indústria:** Infraero (Aeroporto Internacional do Rio de Janeiro), CEDAE-RJ (Adutora Guandu), Flowserve, NG Metalúrgica, Cobelux.
+
+## Destaques do Portfólio (51 Empreendimentos Executados)
+- Projeto, montagem, testes e comissionamento da Subestação 138 kV isolada a gás SF6 (GIS SUB-210) e SUB-200 (13,8 kV) na REDUC (Petrobras).
+- Construção e montagem de Linha de Transmissão 345 kV (loop de 52 km) interligando SE Venda das Pedras à LT 345 kV Adrianópolis–Macaé.
+- Obras civis e montagem eletromecânica para reconstrução da LT 440 kV Ilha Solteira – Bauru.
+- Alteração de traçado das LTs 230 kV e 345 kV para a SE Piratininga II (IEPINHEIROS / CTEEP) e interligação 345/138 kV na SE Bandeirantes.
+- Construção, montagem e lançamento de 57 km de LT 138 kV em Linhares – ES e construção da LT 345 kV Atibaia (Furnas).
+- Elaboração de Especificação Técnica para o ONS para qualificação nacional de Sistemas SCADA de Supervisão e Controle.
+- Implantação do Sistema de Supervisão e Controle da SE Gurupi (interligação Norte–Sul do Brasil).
+- Automação de abastecimento de QAV no Aeroporto do Galeão (CLPs redundantes Rockwell, 1.000 pontos I/O) e sistemas de supervisão/acesso para a Infraero.
+
+## Páginas Principais do Site
+- [Home](https://www.adoublea.com.br/): Visão geral, indicadores técnicos, áreas de atuação e destaques de obras.
+- [Empresa](https://www.adoublea.com.br/empresa.html): História institucional, Missão, Visão, Valores e metodologia EPC.
+- [Atividades](https://www.adoublea.com.br/atividades.html): Detalhamento técnico completo de Subestações, Automação/SCADA, Linhas de Transmissão e perguntas frequentes.
+- [Clientes e Projetos](https://www.adoublea.com.br/clientes.html): Lista integral e filtrável dos 51 projetos realizados e galeria com 20 fotos de campo.
+- [Contatos](https://www.adoublea.com.br/contato.html): Formulário de escopo técnico, telefones diretos e endereço da sede no Rio de Janeiro.

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.adoublea.com.br/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.adoublea.com.br/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.adoublea.com.br/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.adoublea.com.br/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.adoublea.com.br/" />
+  </url>
+  <url>
+    <loc>https://www.adoublea.com.br/empresa.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.adoublea.com.br/empresa.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.adoublea.com.br/empresa.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.adoublea.com.br/empresa.html?lang=es" />
+  </url>
+  <url>
+    <loc>https://www.adoublea.com.br/atividades.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.adoublea.com.br/atividades.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.adoublea.com.br/atividades.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.adoublea.com.br/atividades.html?lang=es" />
+  </url>
+  <url>
+    <loc>https://www.adoublea.com.br/clientes.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.adoublea.com.br/clientes.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.adoublea.com.br/clientes.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.adoublea.com.br/clientes.html?lang=es" />
+  </url>
+  <url>
+    <loc>https://www.adoublea.com.br/contato.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.adoublea.com.br/contato.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.adoublea.com.br/contato.html?lang=en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.adoublea.com.br/contato.html?lang=es" />
+  </url>
+</urlset>
