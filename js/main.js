@@ -47,7 +47,7 @@ const I18N = {
     p4Title: 'Cibersegurança',
     m1Val: '13,8 a 500 kV',
     m1Label: 'Subestações elétricas (AIS/GIS) e linhas de transmissão de alta tensão',
-    m2Val: '51 Projetos',
+    m2Val: 'Projetos',
     m2Label: 'Grandes empreendimentos para energia, óleo & gás e infraestrutura',
     m3Val: 'Ciclo Completo',
     m3Label: 'Projeto básico/executivo, montagem, testes e operação assistida',
@@ -253,7 +253,7 @@ const I18N = {
     p4Title: 'Cybersecurity',
     m1Val: '13.8 to 500 kV',
     m1Label: 'High-voltage substations (AIS/GIS) and power transmission lines',
-    m2Val: '51 Projects',
+    m2Val: 'Projects',
     m2Label: 'Major deployments across utilities, oil & gas, and infrastructure',
     m3Val: 'Full Lifecycle',
     m3Label: 'Basic/executive design, assembly, testing, and assisted operation',
@@ -455,7 +455,7 @@ const I18N = {
     p4Title: 'Ciberseguridad',
     m1Val: '13,8 a 500 kV',
     m1Label: 'Subestaciones eléctricas (AIS/GIS) y líneas de transmisión de alta tensión',
-    m2Val: '51 Proyectos',
+    m2Val: 'Proyectos',
     m2Label: 'Grandes obras para el sector eléctrico, petróleo y gas e infraestructura',
     m3Val: 'Ciclo Completo',
     m3Label: 'Proyecto básico/ejecutivo, montaje, pruebas y operación asistida',
@@ -679,7 +679,11 @@ document.addEventListener('DOMContentLoaded', () => {
   function setHeroSlide(index, animate = true) {
     if (!tabs.length) return;
     activeIdx = (index + tabs.length) % tabs.length;
-    tabs.forEach((t, i) => t.classList.toggle('active', i === activeIdx));
+    tabs.forEach((t, i) => {
+      const isAct = i === activeIdx;
+      t.classList.toggle('active', isAct);
+      t.setAttribute('aria-selected', String(isAct));
+    });
     bgs.forEach((b, i) => b.classList.toggle('active', i === activeIdx));
     renderHeroText(activeIdx, animate);
   }
@@ -697,6 +701,28 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     prevBtn?.addEventListener('click', () => { setHeroSlide(activeIdx - 1, true); startHeroCycle(); });
     nextBtn?.addEventListener('click', () => { setHeroSlide(activeIdx + 1, true); startHeroCycle(); });
+
+    const heroSwipeZone = document.querySelector('.hero-stage') || document.querySelector('.hero');
+    if (heroSwipeZone) {
+      let touchStartX = 0;
+      let touchStartY = 0;
+      heroSwipeZone.addEventListener('touchstart', e => {
+        if (!e.touches || e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }, { passive: true });
+
+      heroSwipeZone.addEventListener('touchend', e => {
+        if (!e.changedTouches || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+          setHeroSlide(dx < 0 ? activeIdx + 1 : activeIdx - 1, true);
+          startHeroCycle();
+        }
+      }, { passive: true });
+    }
+
     startHeroCycle();
   }
 
@@ -777,6 +803,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     renderHeroText(activeIdx, false);
+    tabs.forEach(tab => {
+      const num = tab.querySelector('.pillar-num')?.textContent?.trim() || '';
+      const title = tab.querySelector('.pillar-title')?.textContent?.trim() || '';
+      if (title) tab.setAttribute('aria-label', `${num} - ${title}`);
+    });
     updatePortfolioFilter();
 
     langBtns.forEach(btn => {

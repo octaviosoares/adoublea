@@ -57,6 +57,8 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -64,7 +66,9 @@ body {
   color: var(--slate-800);
   background-color: var(--white);
   line-height: 1.62;
+  max-width: 100%;
   overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -115,6 +119,7 @@ img {
 .brand-kicker::after {
   content: '';
   display: inline-block;
+  flex-shrink: 0;
   height: 3px;
   border-radius: 2px;
   background: linear-gradient(90deg, var(--azure-500), var(--cyan-400));
@@ -183,7 +188,8 @@ img {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 8px 0;
+  padding-top: 8px;
+  padding-bottom: 8px;
   gap: 16px;
   flex-wrap: wrap;
 }
@@ -446,6 +452,15 @@ img {
   overflow: hidden;
 }
 
+.hero-stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
 .hero-backgrounds {
   position: absolute;
   inset: 0;
@@ -493,7 +508,8 @@ img {
 .hero-content {
   position: relative;
   z-index: 2;
-  padding: 96px 0 32px;
+  padding-top: 96px;
+  padding-bottom: 32px;
   flex: 1;
   display: flex;
   align-items: center;
@@ -731,7 +747,7 @@ img {
 
 .clients-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 14px;
 }
 
@@ -741,6 +757,8 @@ img {
   border-radius: var(--radius-sm);
   padding: 16px 18px;
   height: 92px;
+  min-width: 0;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -749,7 +767,7 @@ img {
 
 .client-card img {
   max-height: 52px;
-  max-width: 145px;
+  max-width: min(145px, 100%);
   width: auto;
   object-fit: contain;
   filter: grayscale(1);
@@ -1527,21 +1545,21 @@ img {
   }
   .hero-layout,
   .about-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 36px;
   }
 
   .bento-grid,
   .lifecycle-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .clients-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .about-floating-card {
@@ -1560,12 +1578,48 @@ img {
     display: none;
   }
 
-  .metrics-grid {
-    grid-template-columns: repeat(2, 1fr);
+  .hero {
+    min-height: 0;
   }
 
-  .metric-item {
+  .hero-stage {
+    min-height: 500px;
+  }
+
+  .hero-bg:nth-child(4) {
+    background-position: 68% center;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(2, 11, 33, 0.84) 0%,
+      rgba(3, 23, 61, 0.44) 36%,
+      rgba(2, 11, 33, 0.05) 66%,
+      rgba(2, 11, 33, 0.58) 100%
+    );
+  }
+
+  .hero-content {
+    padding-top: 32px;
+    padding-bottom: 16px;
+    align-items: flex-start;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 28px;
+  }
+
+  .metric-item,
+  .metric-item:first-child,
+  .metric-item:last-child {
+    padding: 22px 0;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .metric-item:nth-last-child(-n+2) {
+    border-bottom: none;
   }
 
   .metric-item::before,
@@ -1573,18 +1627,76 @@ img {
     display: none;
   }
 
-  .hero-tabs-bar {
-    grid-template-columns: 1fr;
-    width: 100%;
+  .hero-dock-wrap {
+    padding-bottom: 16px;
   }
 
   .hero-dock {
-    flex-direction: column;
-    align-items: stretch;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .hero-tabs-bar {
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    gap: 6px;
+    padding: 5px;
+    border-radius: 999px;
+    background: rgba(2, 11, 33, 0.58);
+    backdrop-filter: blur(10px);
+  }
+
+  .pillar-tab {
+    padding: 0;
+    border-radius: 999px;
+    border: none;
+    background: transparent;
+  }
+
+  .pillar-tab:hover,
+  .pillar-tab.active {
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+  }
+
+  .pillar-num {
+    min-width: 38px;
+    height: 32px;
+    padding: 0 10px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.78rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(226, 234, 245, 0.9);
+    transition: all 0.22s ease;
+  }
+
+  .pillar-tab.active .pillar-num {
+    background: var(--grad-ribbon);
+    color: var(--white);
+    box-shadow: 0 4px 14px rgba(15, 149, 238, 0.48);
+  }
+
+  .pillar-title {
+    display: none;
   }
 
   .hero-arrows {
-    display: none;
+    display: inline-flex;
+    gap: 6px;
+  }
+
+  .hero-arrow {
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    background: rgba(2, 11, 33, 0.58);
   }
 
   .featured-scopes {
@@ -1607,15 +1719,73 @@ img {
   .lifecycle-grid,
   .mvv-pills,
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .clients-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .client-card {
+    padding: 14px 12px;
+    height: 82px;
+  }
+
+  .client-card img {
+    max-width: 100%;
+    max-height: 44px;
+  }
+
+  .about-visual {
+    padding: 0;
+  }
+
+  .about-emblem-badge {
+    top: 10px;
+    right: 10px;
+  }
+
+  .hero-stage {
+    min-height: 465px;
+  }
+
+  .hero-content {
+    padding-top: 26px;
+    padding-bottom: 12px;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.85rem, 6.8vw, 2.25rem);
+    margin-bottom: 8px;
+  }
+
+  .hero-lead {
+    font-size: 0.94rem;
+    line-height: 1.46;
+  }
+
+  .brand-kicker {
+    font-size: 0.72rem;
+    letter-spacing: 0.13em;
+    gap: 10px;
+  }
+
+  .brand-kicker::before,
+  .brand-kicker::after {
+    width: 20px;
   }
 
   .metrics-grid {
     grid-template-columns: 1fr;
+  }
+
+  .metric-item:nth-last-child(2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .metric-item:last-child {
+    border-bottom: none;
   }
 
   .brand-logo img {
@@ -1723,7 +1893,7 @@ img {
 .search-input-wrap {
   position: relative;
   flex: 1;
-  min-width: 260px;
+  min-width: min(260px, 100%);
 }
 
 .search-input-wrap svg {
@@ -2137,7 +2307,7 @@ textarea.form-control {
   .tech-panel,
   .contact-layout,
   .mvv-big-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .tech-panel-media {

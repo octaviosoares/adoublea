@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
 
   <!-- Structured Data (JSON-LD) for Google & AI Search Engines (ChatGPT, Gemini, Perplexity) -->
   <script type="application/ld+json">
@@ -152,73 +152,75 @@
   <main id="inicio">
     <!-- Cinematic Hero Showcase: Vivid Full-View Service Banners + Minimal Copy -->
     <section class="hero" aria-label="Destaque Principal">
-      <div class="hero-backgrounds">
-        <div class="hero-bg active" style="background-image: url('img/banner/banner2-hd.webp');"></div>
-        <div class="hero-bg" style="background-image: url('img/banner/banner3-hd.webp');"></div>
-        <div class="hero-bg" style="background-image: url('img/banner/banner1-hd.webp');"></div>
-        <div class="hero-bg" style="background-image: url('img/banner/banner4-hd.webp');"></div>
-      </div>
-      <div class="hero-overlay"></div>
-
-      <!-- Subtle Architectural AA Ribbon Watermark at Far Right -->
-      <svg class="hero-ribbon-motif" viewBox="0 0 700 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-          <linearGradient id="ribBright" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#22beff" stop-opacity="0.9"/>
-            <stop offset="100%" stop-color="#065ec2" stop-opacity="0.15"/>
-          </linearGradient>
-          <linearGradient id="ribDark" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#0f95ee" stop-opacity="0.45"/>
-            <stop offset="100%" stop-color="#03173d" stop-opacity="0.05"/>
-          </linearGradient>
-        </defs>
-        <path d="M126 460 L306 60 H376 L196 460 Z" fill="url(#ribBright)"/>
-        <path d="M270 460 L450 60 H526 L346 460 Z" fill="url(#ribBright)"/>
-        <path d="M450 60 H530 L690 460 H610 Z" fill="url(#ribDark)"/>
-      </svg>
-
-      <div class="container hero-content">
-        <div class="hero-slide-copy" id="heroSlideCopy">
-          <div class="brand-kicker on-dark left-only" id="heroKicker">01 / 04 • 13,8 kV A 500 kV</div>
-          <h1>
-            <span id="heroLine1">Construção de</span>
-            <span class="accent" id="heroLine2">Subestações</span>
-          </h1>
-          <p class="hero-lead" id="heroSub">
-            Projetos, montagem eletromecânica, subestações AIS/GIS (SF6) e comissionamento.
-          </p>
+      <div class="hero-stage">
+        <div class="hero-backgrounds">
+          <div class="hero-bg active" style="background-image: url('img/banner/banner2-hd.webp');"></div>
+          <div class="hero-bg" style="background-image: url('img/banner/banner3-hd.webp');"></div>
+          <div class="hero-bg" style="background-image: url('img/banner/banner1-hd.webp');"></div>
+          <div class="hero-bg" style="background-image: url('img/banner/banner4-hd.webp');"></div>
         </div>
-      </div>
+        <div class="hero-overlay"></div>
 
-      <!-- Compact Horizontal Service Switcher Dock (leaves photo unobstructed!) -->
-      <div class="container hero-dock-wrap">
-        <div class="hero-dock">
-          <div class="hero-tabs-bar" role="tablist" aria-label="Serviços em Destaque">
-            <button type="button" class="pillar-tab active" role="tab">
-              <span class="pillar-num">01</span>
-              <span class="pillar-title" data-i18n="p1Title">Construção de Subestações</span>
-            </button>
-            <button type="button" class="pillar-tab" role="tab">
-              <span class="pillar-num">02</span>
-              <span class="pillar-title" data-i18n="p2Title">Linhas de Transmissão</span>
-            </button>
-            <button type="button" class="pillar-tab" role="tab">
-              <span class="pillar-num">03</span>
-              <span class="pillar-title" data-i18n="p3Title">Automação Industrial</span>
-            </button>
-            <button type="button" class="pillar-tab" role="tab">
-              <span class="pillar-num">04</span>
-              <span class="pillar-title" data-i18n="p4Title">Cibersegurança</span>
-            </button>
+        <!-- Subtle Architectural AA Ribbon Watermark at Far Right -->
+        <svg class="hero-ribbon-motif" viewBox="0 0 700 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="ribBright" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#22beff" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#065ec2" stop-opacity="0.15"/>
+            </linearGradient>
+            <linearGradient id="ribDark" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0f95ee" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="#03173d" stop-opacity="0.05"/>
+            </linearGradient>
+          </defs>
+          <path d="M126 460 L306 60 H376 L196 460 Z" fill="url(#ribBright)"/>
+          <path d="M270 460 L450 60 H526 L346 460 Z" fill="url(#ribBright)"/>
+          <path d="M450 60 H530 L690 460 H610 Z" fill="url(#ribDark)"/>
+        </svg>
+
+        <div class="container hero-content">
+          <div class="hero-slide-copy" id="heroSlideCopy">
+            <div class="brand-kicker on-dark left-only" id="heroKicker">01 / 04 • 13,8 kV A 500 kV</div>
+            <h1>
+              <span id="heroLine1">Construção de</span>
+              <span class="accent" id="heroLine2">Subestações</span>
+            </h1>
+            <p class="hero-lead" id="heroSub">
+              Projetos, montagem eletromecânica, subestações AIS/GIS (SF6) e comissionamento.
+            </p>
           </div>
+        </div>
 
-          <div class="hero-arrows">
-            <button type="button" class="hero-arrow" id="heroPrev" aria-label="Slide anterior">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
-            </button>
-            <button type="button" class="hero-arrow" id="heroNext" aria-label="Próximo slide">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg>
-            </button>
+        <!-- Compact Horizontal Service Switcher Dock (leaves photo unobstructed!) -->
+        <div class="container hero-dock-wrap">
+          <div class="hero-dock">
+            <div class="hero-tabs-bar" role="tablist" aria-label="Serviços em Destaque">
+              <button type="button" class="pillar-tab active" role="tab" aria-selected="true" aria-label="01 - Construção de Subestações">
+                <span class="pillar-num">01</span>
+                <span class="pillar-title" data-i18n="p1Title">Construção de Subestações</span>
+              </button>
+              <button type="button" class="pillar-tab" role="tab" aria-selected="false" aria-label="02 - Linhas de Transmissão">
+                <span class="pillar-num">02</span>
+                <span class="pillar-title" data-i18n="p2Title">Linhas de Transmissão</span>
+              </button>
+              <button type="button" class="pillar-tab" role="tab" aria-selected="false" aria-label="03 - Automação Industrial">
+                <span class="pillar-num">03</span>
+                <span class="pillar-title" data-i18n="p3Title">Automação Industrial</span>
+              </button>
+              <button type="button" class="pillar-tab" role="tab" aria-selected="false" aria-label="04 - Cibersegurança">
+                <span class="pillar-num">04</span>
+                <span class="pillar-title" data-i18n="p4Title">Cibersegurança</span>
+              </button>
+            </div>
+
+            <div class="hero-arrows">
+              <button type="button" class="hero-arrow" id="heroPrev" aria-label="Slide anterior">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button type="button" class="hero-arrow" id="heroNext" aria-label="Próximo slide">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
           </div>
         </div>
       </div>
@@ -231,7 +233,7 @@
             <div class="metric-label" data-i18n="m1Label">Subestações elétricas (AIS/GIS) e linhas de transmissão de alta tensão</div>
           </div>
           <div class="metric-item">
-            <div class="metric-val" data-i18n="m2Val">51 Projetos</div>
+            <div class="metric-val" data-i18n="m2Val">Projetos</div>
             <div class="metric-label" data-i18n="m2Label">Grandes empreendimentos para energia, óleo &amp; gás e infraestrutura</div>
           </div>
           <div class="metric-item">
@@ -700,6 +702,6 @@
   <a class="whatsapp-float" href="https://wa.me/5521998269895" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
     <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.04 3C9.4 3 4 8.36 4 14.97c0 2.11.56 4.17 1.62 5.99L4 29l8.25-2.15a12.1 12.1 0 0 0 3.79.6h.01C22.68 27.45 28 22.09 28 15.48 28 8.87 22.68 3 16.04 3Zm0 22.4h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-4.9 1.28 1.3-4.77-.24-.39a9.9 9.9 0 0 1-1.52-5.3c0-5.5 4.5-9.97 10.04-9.97 5.53 0 9.9 4.47 9.9 9.97 0 5.5-4.46 10.8-9.1 10.8Zm5.47-7.47c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.25-.59-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.37-.28.3-1.05 1.03-1.05 2.5 0 1.48 1.08 2.9 1.23 3.1.15.2 2.12 3.23 5.13 4.53.72.31 1.28.5 1.71.63.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"/></svg>
   </a>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>

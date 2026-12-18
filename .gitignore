@@ -10,3 +10,8 @@ Desktop.ini
 # Local drafts / legacy reference
 _legacy_pages/
 *.log
+
+# Local secrets & deploy cache (never commit)
+.env
+.env.*
+.deploy-cache.json
